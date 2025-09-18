@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@tailwind base; 
+@tailwind components; 
+@tailwind utilities;
+
+body{
+  background-color: rgb(0, 0, 9);
+  margin: 2px;
+}
+
+input, textarea, select {
+  @apply border m-2 border-gray-300 rounded-md px-3 max-w-xl py-2 mb-2 w-full dark:bg-gray-800 dark:text-white;
+}
+
+input:focus, textarea:focus, select:focus {
+  @apply outline-none ring-2 ring-blue-500;
+}
+
+button {
+  @apply bg-blue-600 text-white px-4 py-2 rounded-md transition max-w-40 m-2;
+}
+
+button:hover {
+  @apply bg-blue-700;
+}
+
+button:disabled {
+  @apply opacity-50 cursor-not-allowed;
+}
+
+table {
+  @apply w-full border m-4 border-gray-300 max-w-11/12 rounded-md overflow-hidden shadow-sm;
+}
+
+thead {
+  @apply bg-gray-100 dark:bg-gray-700;
+}
+
+th, td {
+  @apply border border-gray-300 px-4 py-2 text-sm;
+}
+
+@keyframes scrollX {
+  0% {transform : translateX(0)}
+  100% {transform : translateX(-50%)}
+}
+
+.animate-scroll{
+  display: flex;
+  gap: 1.5rem;
+  animation: scrollX 20s linear infinite;
+  width: max-content;
+}
